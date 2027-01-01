@@ -50,3 +50,7 @@ def main(argv: list[str] | None = None) -> None:
     print(f"Dziennik zostaje na tym komputerze, w pliku {journal_db.database_path()}")
     print("Zatrzymaj serwer skrótem Ctrl+C.")
     uvicorn.run(app, host=args.host, port=port, log_level="info")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
