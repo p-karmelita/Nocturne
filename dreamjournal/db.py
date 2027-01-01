@@ -30,3 +30,10 @@ MOODS = (
 INTENSITY_MAX = 5
 LEGACY_INTENSITY = 3
 _SYMBOL_RE = re.compile(r"[^\W\d_](?:[^\W\d_]|[ '\-]){1,48}\Z", re.UNICODE)
+
+
+def database_path() -> Path:
+    raw = os.environ.get("DREAMJOURNAL_DB")
+    if raw:
+        return Path(raw)
+    return ROOT / "data" / "dreams.db"
