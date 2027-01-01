@@ -37,3 +37,6 @@ def database_path() -> Path:
     if raw:
         return Path(raw)
     return ROOT / "data" / "dreams.db"
+
+def media_dir() -> Path:
+    return database_path().parent / "media"
