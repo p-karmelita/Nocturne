@@ -10,3 +10,6 @@ import sqlite3
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+from Nocturne.dreamjournal import techniques
+from Nocturne.dreamjournal import lexicon
