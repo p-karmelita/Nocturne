@@ -1,1 +1,0 @@
-"""Nokturn — lokalny dziennik snów."""
